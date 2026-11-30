@@ -1,0 +1,62 @@
+{
+  "dataset": "same 100,000 synthetic observations created in cell 1",
+  "test_reused_from_cell1": true,
+  "original_manuscript_dataset_recovered": false,
+  "winner_chosen_on_development_validation": "Blend_XGB_0.25_LR_0.75",
+  "threshold_chosen_on_development_validation": 0.5475,
+  "five_fold_cv_best_auc": 0.7748290604551901,
+  "best_grid_params": {
+    "model__subsample": 0.8,
+    "model__scale_pos_weight": 1.0,
+    "model__reg_lambda": 8.0,
+    "model__reg_alpha": 0.0,
+    "model__n_estimators": 400,
+    "model__min_child_weight": 3,
+    "model__max_depth": 2,
+    "model__learning_rate": 0.025,
+    "model__gamma": 0.0,
+    "model__colsample_bytree": 0.75
+  },
+  "same_test_comparison": [
+    {
+      "model": "Earlier vanilla XGBoost",
+      "accuracy": 0.69665,
+      "roc_auc": 0.7667271574835708,
+      "precision_ckd": 0.6949405932803525,
+      "sensitivity": 0.8013064779531845,
+      "specificity": 0.5681666295388728,
+      "f1_ckd": 0.7443428426952088,
+      "tn": 5101,
+      "fp": 3877,
+      "fn": 2190,
+      "tp": 8832
+    },
+    {
+      "model": "Earlier full XGBoost+ADASYN",
+      "accuracy": 0.69595,
+      "roc_auc": 0.7663727103398663,
+      "precision_ckd": 0.6963363267901136,
+      "sensitivity": 0.7949555434585375,
+      "specificity": 0.5744040989084429,
+      "f1_ckd": 0.7423850879051048,
+      "tn": 5157,
+      "fp": 3821,
+      "fn": 2260,
+      "tp": 8762
+    },
+    {
+      "model": "NEW Blend_XGB_0.25_LR_0.75",
+      "accuracy": 0.69485,
+      "roc_auc": 0.7694268301324405,
+      "precision_ckd": 0.742578163526975,
+      "sensitivity": 0.6830883687171112,
+      "specificity": 0.7092893740253954,
+      "f1_ckd": 0.7115920797693871,
+      "tn": 6368,
+      "fp": 2610,
+      "fn": 3493,
+      "tp": 7529
+    }
+  ],
+  "warning": "Higher scores on this generated dataset do not establish superiority on the missing original manuscript dataset."
+}
