@@ -1,0 +1,14 @@
+Feature,Mean_abs_SHAP
+eGFR,0.7219477
+Serum_Creatinine,0.12535329
+BUN,0.08725548
+Creatinine_BUN_Ratio,0.07999665
+Hemoglobin,0.036705557
+Diastolic_BP,0.03642061
+Age,0.029623624
+Systolic_BP,0.02941197
+Albumin,0.026157252
+BP_Product,0.025510076
+Diabetes,0.007915171
+Hypertension,0.0062757465
+Gender,0.0028799328

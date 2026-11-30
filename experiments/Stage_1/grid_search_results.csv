@@ -1,0 +1,5 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'model__max_depth': 4, 'model__min_child_weight': 1}",0.7722614274275947,0.003539245170400521,1
+"{'model__max_depth': 4, 'model__min_child_weight': 3}",0.7722572335806629,0.003523060030124206,2
+"{'model__max_depth': 6, 'model__min_child_weight': 1}",0.7681601782991285,0.003577849280345235,4
+"{'model__max_depth': 6, 'model__min_child_weight': 3}",0.7683030201571821,0.0035301575338872837,3

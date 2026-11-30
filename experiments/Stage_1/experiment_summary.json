@@ -1,0 +1,167 @@
+{
+  "generated_dataset": "independently simulated; not original dataset",
+  "source_paper_results_reproduced": false,
+  "seed": 42,
+  "n_records": 100000,
+  "development_size": 80000,
+  "test_size": 20000,
+  "test_class_counts": {
+    "0": 8978,
+    "1": 11022
+  },
+  "xgb_device": "cuda:0",
+  "chosen_xgb_parameters": {
+    "n_estimators": 500,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.75,
+    "min_child_weight": 1,
+    "scale_pos_weight": 1.25,
+    "tree_method": "hist",
+    "device": "cuda",
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "ADASYN_sample_plan": {
+    "0": 8180
+  },
+  "final_test_metrics": {
+    "model": "D: Full model",
+    "accuracy": 0.69595,
+    "roc_auc": 0.7663727103398663,
+    "f1_ckd": 0.7423850879051048,
+    "precision_ckd": 0.6963363267901136,
+    "sensitivity_ckd": 0.7949555434585375,
+    "specificity_non_ckd": 0.5744040989084429,
+    "tn": 5157,
+    "fp": 3821,
+    "fn": 2260,
+    "tp": 8762
+  },
+  "all_ablation_metrics": [
+    {
+      "model": "A: Vanilla XGBoost",
+      "accuracy": 0.69665,
+      "roc_auc": 0.7667271574835708,
+      "f1_ckd": 0.7443428426952088,
+      "precision_ckd": 0.6949405932803525,
+      "sensitivity_ckd": 0.8013064779531845,
+      "specificity_non_ckd": 0.5681666295388728,
+      "tn": 5101,
+      "fp": 3877,
+      "fn": 2190,
+      "tp": 8832
+    },
+    {
+      "model": "B: + Engineered features",
+      "accuracy": 0.6963,
+      "roc_auc": 0.7668627790289122,
+      "f1_ckd": 0.7440155091031693,
+      "precision_ckd": 0.6947111600818511,
+      "sensitivity_ckd": 0.8008528397749954,
+      "specificity_non_ckd": 0.5679438627756739,
+      "tn": 5099,
+      "fp": 3879,
+      "fn": 2195,
+      "tp": 8827
+    },
+    {
+      "model": "C: + ADASYN",
+      "accuracy": 0.69475,
+      "roc_auc": 0.7663363909900687,
+      "f1_ckd": 0.7411929289075416,
+      "precision_ckd": 0.695631415612318,
+      "sensitivity_ckd": 0.7931409907457811,
+      "specificity_non_ckd": 0.573958565382045,
+      "tn": 5153,
+      "fp": 3825,
+      "fn": 2280,
+      "tp": 8742
+    },
+    {
+      "model": "D: Full model",
+      "accuracy": 0.69595,
+      "roc_auc": 0.7663727103398663,
+      "f1_ckd": 0.7423850879051048,
+      "precision_ckd": 0.6963363267901136,
+      "sensitivity_ckd": 0.7949555434585375,
+      "specificity_non_ckd": 0.5744040989084429,
+      "tn": 5157,
+      "fp": 3821,
+      "fn": 2260,
+      "tp": 8762
+    }
+  ],
+  "baseline_metrics": [
+    {
+      "model": "Logistic regression",
+      "accuracy": 0.6995,
+      "roc_auc": 0.769346612269699,
+      "f1_ckd": 0.7322224202459454,
+      "precision_ckd": 0.7194011556645071,
+      "sensitivity_ckd": 0.7455089820359282,
+      "specificity_non_ckd": 0.6430162619737135,
+      "tn": 5773,
+      "fp": 3205,
+      "fn": 2805,
+      "tp": 8217
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.695,
+      "roc_auc": 0.7623728524643335,
+      "f1_ckd": 0.7266045177482969,
+      "precision_ckd": 0.7179805137289637,
+      "sensitivity_ckd": 0.7354382144801307,
+      "specificity_non_ckd": 0.6453553129873023,
+      "tn": 5794,
+      "fp": 3184,
+      "fn": 2916,
+      "tp": 8106
+    },
+    {
+      "model": "SVM RBF (CPU)",
+      "accuracy": 0.69575,
+      "roc_auc": 0.7542194717068629,
+      "f1_ckd": 0.7298077350028862,
+      "precision_ckd": 0.7146708409426906,
+      "sensitivity_ckd": 0.745599709671566,
+      "specificity_non_ckd": 0.6345511249721542,
+      "tn": 5697,
+      "fp": 3281,
+      "fn": 2804,
+      "tp": 8218
+    },
+    {
+      "model": "Vanilla XGBoost",
+      "accuracy": 0.69665,
+      "roc_auc": 0.7667271574835708,
+      "f1_ckd": 0.7443428426952088,
+      "precision_ckd": 0.6949405932803525,
+      "sensitivity_ckd": 0.8013064779531845,
+      "specificity_non_ckd": 0.5681666295388728,
+      "tn": 5101,
+      "fp": 3877,
+      "fn": 2190,
+      "tp": 8832
+    },
+    {
+      "model": "Full XGBoost + ADASYN + features",
+      "accuracy": 0.69595,
+      "roc_auc": 0.7663727103398663,
+      "f1_ckd": 0.7423850879051048,
+      "precision_ckd": 0.6963363267901136,
+      "sensitivity_ckd": 0.7949555434585375,
+      "specificity_non_ckd": 0.5744040989084429,
+      "tn": 5157,
+      "fp": 3821,
+      "fn": 2260,
+      "tp": 8762
+    }
+  ],
+  "shap_additivity_error": 1.049041748046875e-05,
+  "note": "Never substitute paper-reported scores: these metrics are computed from this run."
+}
