@@ -1,0 +1,14 @@
+# Direct third-party imports in the preserved Python programs and mastan-sir.ipynb.
+# Versions were not fully recorded; this is a dependency list, not a verified lockfile.
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+shap
+lightgbm
+catboost
+ipython
