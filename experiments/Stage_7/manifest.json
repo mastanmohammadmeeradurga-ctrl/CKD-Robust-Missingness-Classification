@@ -1,0 +1,67 @@
+{
+  "experiment": "Stage 7 controlled ablation with paired robustness tests",
+  "mode": "stage6_compatible_existing_synthetic_benchmark",
+  "source": "/kaggle/working/CKD_Independent_Benchmark/synthetic_ckd_new_generator.csv",
+  "synthetic": true,
+  "train_records": 64000,
+  "validation_records": 16000,
+  "test_records": null,
+  "cohort_records": 20000,
+  "model_names": [
+    "A_XGB_ADASYN",
+    "B_Logistic_Regression",
+    "C_Regularized_XGB",
+    "D_Constrained_XGB",
+    "E_Augmented_XGB",
+    "F_Constrained_Augmented_XGB",
+    "G_Constrained_Ensemble",
+    "H_Full_Stage6_Blend"
+  ],
+  "cohort_seeds": [
+    20262728,
+    20262729,
+    20262730
+  ],
+  "label_policy": "Synthetic outcome-first labels: simulation, not clinical diagnosis",
+  "masking": "Same missing-value mask for all models on each cohort/condition; derived variables computed after masking",
+  "thresholds": "Per-model thresholds selected on CLEAN development validation accuracy; frozen for all held-out cohorts and mask levels",
+  "primary_family": "H vs A/B, 0/10/20/30% missingness on cohorts 1601 and 1602 (16 Holm-adjusted tests)",
+  "high_noise_cohort": "Exploratory, not part of primary multiple-testing family",
+  "method_NaN_augmentation_rates": [
+    0.08,
+    0.18
+  ],
+  "missing_test_rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "lab_columns_masked": [
+    "Serum_Creatinine",
+    "BUN",
+    "eGFR",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "Hemoglobin",
+    "Albumin"
+  ],
+  "xgb_device": "cuda",
+  "ADASYN_status": "ADASYN applied",
+  "models": {
+    "C": "unconstrained, clean",
+    "D": "constrained, clean",
+    "E": "unconstrained, missingness-augmented",
+    "F": "constrained, missingness-augmented",
+    "G": "three-bag constrained augmented ensemble",
+    "H": "0.65*G+0.35*regularized_LR"
+  },
+  "notes": [
+    "A/B have different feature sets, reflecting the preexisting controls",
+    "C/D/E/F share the same raw/engineered features and XGBoost hyperparameters",
+    "The simulation design is not intended to validate clinical CKD prediction",
+    "Do not claim the best model on test data was prospectively selected",
+    "SHAP describes a single XGBoost component, not the entire blend"
+  ],
+  "seconds": 33.6
+}
