@@ -1,0 +1,27 @@
+{
+  "meaning": "NEW synthetic benchmark, NOT original manuscript data",
+  "seed": 20261127,
+  "records": 100000,
+  "external_records": 20000,
+  "train": 64000,
+  "validation": 16000,
+  "test": 20000,
+  "generator_noise": "1.0 primary and 1.3 shifted-noise external cohort",
+  "target_generation": "latent CKD status drawn first, then biomarker measurements sampled conditional on status",
+  "selected_model": "Regularized Logistic Regression",
+  "selection_rule": "maximum validation accuracy; tie-break validation ROC-AUC",
+  "selected_threshold": 0.525,
+  "paired_test_accuracy_difference_selected_minus_manuscript_control": -9.999999999998899e-05,
+  "paired_accuracy_bootstrap_95pct_ci": [
+    -0.0019000000000000128,
+    0.0016499999999999293
+  ],
+  "manuscript_reported_accuracy": 0.8637,
+  "manuscript_reported_auc": 0.9425,
+  "warning": "These manuscript figures are NOT results on this new dataset; do not claim direct numerical replication.",
+  "runtime_seconds": 83.0,
+  "software": {
+    "python": "3.13.16",
+    "xgboost": "3.4.1"
+  }
+}

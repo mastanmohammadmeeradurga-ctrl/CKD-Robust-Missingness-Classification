@@ -1,0 +1,4 @@
+config,mean_auc,sd_auc,params
+1,0.9869380620830114,0.00032665617025871114,"{""n_estimators"": 550, ""max_depth"": 3, ""learning_rate"": 0.045, ""min_child_weight"": 3, ""subsample"": 0.9, ""colsample_bytree"": 0.9, ""reg_lambda"": 3, ""reg_alpha"": 0}"
+3,0.9868050378112067,0.0002157062127812713,"{""n_estimators"": 450, ""max_depth"": 4, ""learning_rate"": 0.06, ""min_child_weight"": 2, ""subsample"": 0.8, ""colsample_bytree"": 0.85, ""reg_lambda"": 2, ""reg_alpha"": 0.2}"
+2,0.9867366562732476,0.00037056694723728364,"{""n_estimators"": 650, ""max_depth"": 5, ""learning_rate"": 0.035, ""min_child_weight"": 4, ""subsample"": 0.85, ""colsample_bytree"": 0.85, ""reg_lambda"": 5, ""reg_alpha"": 0.1}"
