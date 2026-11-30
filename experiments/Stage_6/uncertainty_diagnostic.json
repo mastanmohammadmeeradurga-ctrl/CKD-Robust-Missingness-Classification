@@ -1,0 +1,6 @@
+{
+  "retained_fraction": 0.8029,
+  "robust_model_accuracy_on_low_disagreement": 0.9817536430439656,
+  "overall_robust_model_accuracy": 0.9423,
+  "note": "Disagreement cutoff fixed at the 80th percentile of VALIDATION disagreement, then applied to test. No clinical triage validation."
+}

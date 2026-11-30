@@ -1,0 +1,7 @@
+cohort,chosen,against,delta_accuracy,CI_low,CI_high,mcnemar_p_unadjusted,selected_only_correct,comparator_only_correct,mcnemar_p_holm
+new_seed_801,Robust_XGB_LR_Blend,XGB_ADASYN,0.0026,0.001,0.0042,0.0017849283466971851,160,108,0.008924641733485925
+new_seed_801,Robust_XGB_LR_Blend,Logistic_Regression,0.0007,-0.00045,0.00185,0.2613502966249506,74,60,0.7840508898748517
+new_seed_802,Robust_XGB_LR_Blend,XGB_ADASYN,0.00275,0.0012,0.0043,0.000797842241735503,158,103,0.004787053450413018
+new_seed_802,Robust_XGB_LR_Blend,Logistic_Regression,0.00015,-0.0008512499999999999,0.0012,0.8481947835965661,56,53,1.0
+shifted_measurement_noise,Robust_XGB_LR_Blend,XGB_ADASYN,0.0016,-0.0004,0.00355,0.13210112584887546,228,196,0.5284045033955018
+shifted_measurement_noise,Robust_XGB_LR_Blend,Logistic_Regression,-0.0003,-0.00175,0.00115,0.7372740213789892,108,114,1.0

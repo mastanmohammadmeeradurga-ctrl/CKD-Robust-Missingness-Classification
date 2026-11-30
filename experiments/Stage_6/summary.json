@@ -1,0 +1,40 @@
+{
+  "dataset": "Stage 5 synthetic generator, fixed seed (NOT clinical validation)",
+  "synthetic": true,
+  "n_records": 100000,
+  "train": 64000,
+  "validation": 16000,
+  "test": null,
+  "excluded_old_benchmark_test": 20000,
+  "selection_metric": "0.65*clean_accuracy + 0.20*missing10_accuracy + 0.15*missing20_accuracy, all validation-only",
+  "selected_model": "Robust_XGB_LR_Blend",
+  "candidate_thresholds": {
+    "XGB_ADASYN": 0.6000000000000003,
+    "Logistic_Regression": 0.5100000000000002,
+    "Robust_Constrained_XGB": 0.4500000000000001,
+    "Robust_XGB_LR_Blend": 0.5000000000000002
+  },
+  "baseline_status": "adasyn_used",
+  "constraints": {
+    "Serum_Creatinine": 1,
+    "BUN": 1,
+    "eGFR": -1
+  },
+  "masked_lab_features": [
+    "Serum_Creatinine",
+    "BUN",
+    "eGFR",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "Hemoglobin",
+    "Albumin"
+  ],
+  "fresh_synthetic_seeds": [
+    20261928,
+    20261929,
+    20261930
+  ],
+  "scope": "Clinical records are observational; synthetic results are simulation-only. No CKD diagnosis is inferred from synthetic labels.",
+  "novelty_note": "Methodological novelty must be established via literature review; this code does not by itself demonstrate novelty.",
+  "runtime_seconds": 28.6
+}
