@@ -109,12 +109,12 @@ The original sources retain `/kaggle/working` and `/mnt/data` paths. Local users
 ```text
 archives/                 Seven original experiment ZIPs
 paper/                    Original workflow figure; paper PDF intentionally excluded
-datasets/synthetic/       Three original synthetic source CSVs, by experiment
+datasets/synthetic/       Three original synthetic source CSVs
 datasets/documentation/   Data provenance and schema
 experiments/              Seven bundles of original results, summaries, and figures
 notebooks/                Original mastan-sir.ipynb plus four standalone notebooks
 source_code/              Four standalone original Python programs
-trained_models/           Original serialized pipelines/models, by experiment
+trained_models/           Original models with experiment-prefixed filenames
 results/                  Table, figure, and statistical-analysis indexes
 documentation/            Reproduction, limitations, source audit, file manifest
 ```
