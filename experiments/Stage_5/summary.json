@@ -1,0 +1,22 @@
+{
+  "scope": "Synthetic CKD classification only; not real clinical diagnosis",
+  "data_origin": "Existing CKD_Independent_Benchmark dataset",
+  "seed": 20261127,
+  "records": 100000,
+  "prior_benchmark_test_rows_deliberately_excluded": 20000,
+  "train_rows": 64000,
+  "validation_rows": 16000,
+  "oof_folds": 5,
+  "selected_model": "Logistic Regression",
+  "selection": "highest validation accuracy, then ROC-AUC; thresholds chosen on validation only",
+  "selected_threshold": 0.51,
+  "baseline_validation_threshold": 0.605,
+  "new_independent_cohort_seeds": [
+    20261627,
+    20261628,
+    20261629
+  ],
+  "baseline_original_manuscript_results_are_not_reproduced": true,
+  "interpretation": "Changing synthetic-data generators cannot establish superiority over the manuscript; any gains here are limited to this simulation.",
+  "duration_seconds": 49.3
+}

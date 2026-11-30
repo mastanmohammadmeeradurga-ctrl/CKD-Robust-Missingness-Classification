@@ -1,0 +1,2 @@
+cohort,selected_model,accuracy_delta,CI_lower,CI_upper,mcnemar_exact_two_sided_p,discordant_selected_correct_baseline_wrong,discordant_selected_wrong_baseline_correct
+new_seed_A,Logistic Regression,0.0021499999999999853,0.00039999999999995595,0.0040000000000000036,0.022004307223027587,190,147
