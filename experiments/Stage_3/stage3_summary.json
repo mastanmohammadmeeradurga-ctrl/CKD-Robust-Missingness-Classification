@@ -1,0 +1,43 @@
+{
+  "data_origin": "Synthetic data generated in Cell 1; NOT the unavailable original manuscript dataset",
+  "same_test_records_as_previous_cells": true,
+  "test_set_previously_examined": true,
+  "stage3_exploratory_not_confirmatory": true,
+  "stage2_candidate": "Blend_XGB_0.25_LR_0.75",
+  "stage3_base_model_fit_records": 64000,
+  "old_final_model_fit_records": 80000,
+  "calibration_fit_records": 8000,
+  "calibrator_selection_records": 4000,
+  "threshold_selection_records": 4000,
+  "test_records": 20000,
+  "selected_calibration": "Platt_sigmoid",
+  "primary_policy": "CKD_sensitivity_at_least_85pct",
+  "primary_threshold": 0.386,
+  "primary_test_metrics": {
+    "method": "Stage3 CKD_sensitivity_at_least_85pct",
+    "threshold": 0.386,
+    "accuracy": 0.68455,
+    "roc_auc": 0.7694181191475975,
+    "CKD_precision": 0.6661964877635941,
+    "CKD_F1": 0.7496527915558906,
+    "CKD_sensitivity": 0.8570132462348031,
+    "nonCKD_specificity": 0.47282245488973046,
+    "balanced_accuracy": 0.6649178505622668,
+    "Brier": 0.1939337726995946,
+    "ECE": 0.010702387156929992,
+    "TP": 9446,
+    "FP": 4733,
+    "FN": 1576,
+    "TN": 4245
+  },
+  "primary_policy_selected_using_test": false,
+  "calibration_method_selected_using_test": false,
+  "notes": [
+    "Stage 3 reuses Stage-2 models trained on Xfit, not final_models fitted on Xdev.",
+    "Stage 2 had previously used Xval to select its winning candidate. Thus Stage 3 validation reuse is exploratory.",
+    "Sensitivity constraints apply to development-validation predictions; independent test sensitivity need not satisfy them.",
+    "Probability calibration does not by itself guarantee increased classification accuracy or AUC.",
+    "Bootstrap intervals are descriptive because the same test set was repeatedly examined in previous experiments.",
+    "This simulation is not evidence of clinical CKD diagnostic effectiveness."
+  ]
+}
